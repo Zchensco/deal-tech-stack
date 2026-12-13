@@ -4,6 +4,7 @@ type: dataset
 title: "Deal Tech Stack dataset"
 version: "2026-12-08"
 date-released: "2026-12-13"
+doi: 10.5281/zenodo.25145239
 license: CC-BY-4.0
 url: "https://dealtechstack.com/"
 authors:

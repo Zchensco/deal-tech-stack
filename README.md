@@ -25,6 +25,10 @@ configs:
 
 # Deal Tech Stack dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25145239.svg)](https://doi.org/10.5281/zenodo.25145239)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25145239 (all versions: https://doi.org/10.5281/zenodo.25145238).
+
 Software and services used to run an M&A deal or a financing round, from deal CRM to post merger integration, with what each vendor publishes about pricing, sign up, security certifications and buyer needs, quoted from the vendor's own pages.
 
 Source site: https://dealtechstack.com/ (the method, the reading rules and the update log are published there). Version 2026-12-08.
