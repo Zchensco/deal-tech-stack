@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Deal Tech Stack dataset"
+version: "2026-12-08"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://dealtechstack.com/"
+authors:
+  - name: "Deal Tech Stack"
+keywords:
+  - "M&A"
+  - "deal software"
+  - "virtual data room"
+  - "pricing"
+  - "financing"
+  - "vendor landscape"

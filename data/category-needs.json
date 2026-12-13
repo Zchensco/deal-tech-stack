@@ -1,0 +1,4067 @@
+{
+ "source": "category-needs.csv",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "updated": "2026-12-08",
+ "rows": [
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "The exact pricing depends on a few factors specific to your organization and team, so we will need to get in touch to give you the most accurate pricing information.",
+   "url": "https://www.4degrees.ai/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Affinity is priced per user per year, billed annually, across four tiers. Essential is $2,000 per user per year, Scale is $2,300, and Advanced is $2,700.",
+   "url": "https://www.affinity.co/product/affinity-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Get pricing",
+   "url": "https://edda.co/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a Demo",
+   "url": "https://www.4degrees.ai/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a demo",
+   "url": "https://www.affinity.co/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Get a Demo",
+   "url": "https://www.altvia.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Schedule a demo",
+   "url": "https://www.intapp.com/dealcloud/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Get a demo",
+   "url": "https://edda.co/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book A Demo",
+   "url": "https://www.navatargroup.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "email-capture",
+   "level": "stated_auto",
+   "quote": "4Degrees eliminates tedious data entry by automatically logging interactions from email and calendar systems, enriching contacts with third-party data, and intelligently capturing key deal activities.",
+   "url": "https://www.4degrees.ai/crm",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "email-capture",
+   "level": "stated_auto",
+   "quote": "Affinity captures every email, meeting, and calendar interaction across your firm automatically. No manual entry, ever.",
+   "url": "https://www.affinity.co/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "email-capture",
+   "level": "stated_auto",
+   "quote": "Every call, every email, every touchpoint is captured automatically, so nothing depends on memory.",
+   "url": "https://altvia.com/crm/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "email-capture",
+   "level": "stated_auto",
+   "quote": "Automatically log interactions and meetings from Outlook.",
+   "url": "https://www.intapp.com/dealcloud/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "email-capture",
+   "level": "stated_integration",
+   "quote": "Link relevant emails to their corresponding company profiles using Edda’s in-platform inbox or Gmail & Outlook plugins.",
+   "url": "https://edda.co/dealflow/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "email-capture",
+   "level": "stated_auto",
+   "quote": "A PERE CRM integrates seamlessly with Outlook, Gmail, Salesforce, and calendar apps, ensuring data flows automatically across systems. Navatar’s AI-powered platform captures emails, meetings, and interactions in real time.",
+   "url": "https://www.navatargroup.com/private-equity-real-estate-crm-software/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "data-enrichment",
+   "level": "names_provider",
+   "quote": "Keep company and contact records complete with 20+ enrichment sources, including PitchBook, team notes, and AI-powered web research.",
+   "url": "https://www.4degrees.ai/crm",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "data-enrichment",
+   "level": "names_provider",
+   "quote": "Enriched with Affinity’s proprietary data and 40+ sources, including Pitchbook, Preqin, and Grata.",
+   "url": "https://www.affinity.co/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "data-enrichment",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "data-enrichment",
+   "level": "names_provider",
+   "quote": "Automatically populate records with market intelligence from leading providers like Preqin, PitchBook, and FactSet.",
+   "url": "https://www.intapp.com/dealcloud/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "data-enrichment",
+   "level": "names_provider",
+   "quote": "Due diligence research is smooth and thorough thanks to our integrations with Dealroom.co, Crunchbase, and Pitchbook.",
+   "url": "https://edda.co/dealflow/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "data-enrichment",
+   "level": "stated_enrichment",
+   "quote": "Pulls in public and third-party market intelligence",
+   "url": "https://www.navatargroup.com/salesforce-for-private-equity-crm-software/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "4Degrees",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Affinity",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SOC 2 Type II",
+   "url": "https://www.affinity.co/enterprise-grade-security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Altvia",
+   "need": "soc2-report",
+   "level": "unreadable",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "DealCloud",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "SOC 1 and SOC 2 certified",
+   "url": "https://www.intapp.com/cloud/compliance/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Edda",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "We are SOC2 compliant to prevent system abuse, unauthorized removal of data, misuse of software or security issues.",
+   "url": "https://edda.co/trust-center/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-crm",
+   "vendor": "Navatar",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "Navatar uses enterprise-grade encryption, SOC2 compliance, role-based access controls, and regular audits to protect sensitive investor, deal, and portfolio data.",
+   "url": "https://www.navatargroup.com/private-equity-real-estate-crm-software/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "published-price",
+   "level": "unreadable",
+   "quote": "",
+   "url": "https://www.adobe.com/acrobat/business/pricing-plans.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "published-price",
+   "level": "unreadable",
+   "quote": "",
+   "url": "https://www.signnow.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Pricing starts at $425/month. Annual plans are discounted 20% ($340/month).",
+   "url": "https://www.useanvil.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Both prices below are billed yearly. Business costs $15 per user per month, with unlimited envelopes.",
+   "url": "https://boldsign.com/electronic-signature-pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "This is an annual commitment of $360.*",
+   "url": "https://ecom.docusign.com/en-US/plans-and-pricing/esignature",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Starts at $15 / user / month (billed yearly)",
+   "url": "https://sign.dropbox.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "$2,000",
+   "url": "https://www.ontra.ai/products/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Per user, per month, billed annually",
+   "url": "https://www.scrive.com/pricing/esign-online",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Essentials £40+VAT / month billed annually",
+   "url": "https://www.signable.com/plans/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Professional 14-day free trial € 9 per month / 1 user",
+   "url": "https://signrequest.com/en/plans/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Business Businesses, teams, and departments 30 per month, billed yearly; 36 per month, billed monthly 3 Senders",
+   "url": "https://www.signwell.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Xodo Sign has a Free plan for up to 5 documents per month (1 document every 7 days). Basic costs $20 per user per month, or $10 per user per month with yearly billing. Professional costs $32 per user per month, or $16 per user per month with yearly billing.",
+   "url": "https://eversign.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "\"setId\": \"zplan-Standard-yearly\", \"priceValue\": \"10;10;7.5;650",
+   "url": "https://www.zoho.com/sites/zweb/json/pricing/sign-pricing-val.json",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "Up to 10 licenses with free trial.",
+   "url": "https://www.adobe.com/acrobat/business/pricing-plans.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "If you want to try airSlate SignNow as a stand-alone solution, simply sign up for a free trial and test the Business Premium plan’s features for 7 days.",
+   "url": "https://www.signnow.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Free for all",
+   "url": "https://www.useanvil.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Yes, BoldSign offers a free Essential plan that allows individuals and micro-businesses to request up to 25 envelopes per month with no cost, including features like audit trails, signer authentication and automated reminders.",
+   "url": "https://boldsign.com/electronic-signature-pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "Start sending, signing, and managing agreements with a free trial.",
+   "url": "https://www.docusign.com/products/electronic-signature",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Try our free plan",
+   "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "Try us out for free for 14 days.",
+   "url": "https://www.scrive.com/pricing/esign-online",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "Sign up for a 14-day free trial and try out the Bulk Send feature for free!",
+   "url": "https://www.signable.com/bulk-send-for-esignature/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Compare our plans Features Free Professional Business Documents per user per month 10",
+   "url": "https://signrequest.com/en/plans/",
+   "checked": "2026-12-08",
+   "note": "The plan comparison table has a column headed Free, with 10 documents per user per month; the plan cards also offer a 14-day free trial of the paid plans."
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Plans start at $12/user when paying monthly. Free plan available, no credit card required.",
+   "url": "https://www.signwell.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Xodo Sign has a Free plan for up to 5 documents per month (1 document every 7 days).",
+   "url": "https://eversign.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "After the 14-day trial period, if you have not upgraded to a paid plan, you will be automatically moved to the Free plan, with all your data intact.",
+   "url": "https://www.zoho.com/sign/pricing.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "If you have a business and need to manage just a few licenses among users, the Acrobat for teams subscription might be a good option and can be purchased directly.",
+   "url": "https://www.adobe.com/acrobat/business/pricing-plans.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Try for free No credit card required",
+   "url": "https://www.signnow.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Get started free",
+   "url": "https://www.useanvil.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start free trial on the Business plan",
+   "url": "https://boldsign.com/electronic-signature-pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start sending, signing, and managing agreements with a free trial.",
+   "url": "https://www.docusign.com/products/electronic-signature",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start a 30-day free trial",
+   "url": "https://sign.dropbox.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Talk to Us",
+   "url": "https://www.ontra.ai/products/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start free trial",
+   "url": "https://www.scrive.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Plans that grow with your needs, not your headcount. Register today, no credit card required.",
+   "url": "https://www.signable.com/plans/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Send and sign from any device and store your documents safely in the cloud. You can try all our plans for digital signatures free with a 14-day trial.",
+   "url": "https://signrequest.com/en/plans/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Sign up with Google to start",
+   "url": "https://www.signwell.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start for Free No credit card required",
+   "url": "https://eversign.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Get 14-day free trial",
+   "url": "https://www.zoho.com/sign/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Send a document to multiple signers at once to save time. Recipients get their own personalized versions.",
+   "url": "https://www.adobe.com/acrobat/business/sign.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Instead of sending out individual invites, you can use a single template and send it to a list of recipients, each of whom will receive their own copy to sign.",
+   "url": "https://www.signnow.com/help/send-bulk-invites",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "bulk-send",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Send one document to your whole list at once. Each person gets their own copy, filled with their details, to sign.",
+   "url": "https://boldsign.com/electronic-signature-features/bulk-send/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Save time by bulk sending to multiple recipients at one time",
+   "url": "https://ecom.docusign.com/en-US/plans-and-pricing/esignature",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "You can send single and multi-signer signature requests to up to 250 people with bulk send.",
+   "url": "https://help.dropbox.com/share/how-to-send-signature-requests-in-bulk",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "bulk-send",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Bulk send makes it possible to send the same document for signing to multiple recipients individually.",
+   "url": "https://helpcenter.scrive.com/kb/guide/en/bulk-send-aUsPdvlzXC/Steps/2116327",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "However, with eSignature software, you can quickly and easily bulk send a single standardised contract to a number of recipients in just a few clicks. Here’s how, using Signable’s Bulk Send feature!",
+   "url": "https://www.signable.com/bulk-send-for-esignature/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Bulk send options Additional fees apply",
+   "url": "https://signrequest.com/en/plans/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "You can upload a CSV file with the information of a large list of recipients (up to 500 people) to send a template.",
+   "url": "https://help.signwell.com/article/244-bulk-sending",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "Bulk Sending Send the same document or template to many recipients at once to save time on high-volume requests.",
+   "url": "https://eversign.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "bulk-send",
+   "level": "stated",
+   "quote": "In bulk send and SignForms, a unique envelope is generated for every recipient in the uploaded CSV file and every response received respectively.",
+   "url": "https://www.zoho.com/sign/pricing.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Adobe Document Cloud - Acrobat Sign Solutions for enterprise SOC 2-Type 2 (Security, Availability, & Confidentiality)",
+   "url": "https://www.adobe.com/trust/compliance/compliance-list.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SignNow is SOC 2 Type II certified, making it impossible for third parties to access your information without having the appropriate access permission.",
+   "url": "https://www.signnow.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Yes. Anvil is SOC 2 Type II certified and fully HIPAA-compliant, with Business Associate Agreements (BAAs) available for organizations handling protected health information.",
+   "url": "https://www.useanvil.com/products/etch/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Yes, Syncfusion and its Bold product lines are SOC 2 Type 2 Certified. We conduct an annual audit through an independent third-party CPA accredited organization who reviews our internal systems, processes, controls, and evidence.",
+   "url": "https://boldsign.com/soc2-overview/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SOC 1 Type II and SOC 2 Type II Docusign complies with the reporting requirements stipulated by the American Institute of Certified Public Accountants (AICPA) Trust Services Criteria.",
+   "url": "https://www.docusign.com/trust/compliance/certifications",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "The SOC 2 report includes a detailed description of Dropbox Sign’s processes and the more than 100 controls in place to protect your customer data.",
+   "url": "https://trust.dropbox.com/?product=dropboxsign",
+   "checked": "2026-12-08",
+   "note": "The Dropbox Trust Center lists this report under the title \"SOC 2 Type 2\" for Dropbox Sign."
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Ontra holds SOC 2 Type 2, for all 5 trust criteria, ISO 27001:2022, ISO 42001 (the first international standard for managing AI) certifications.",
+   "url": "https://www.ontra.ai/products/security-and-privacy/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SignWell has successfully completed SOC 2 Type II audits for five consecutive years, covering Security, Availability, and Confidentiality",
+   "url": "https://www.signwell.com/security/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Confirms Xodo Sign completed a SOC 2 Type 2 audit of security controls over time.",
+   "url": "https://eversign.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SOC 2 Type II",
+   "url": "https://www.zoho.com/sign/security.html",
+   "checked": "2026-12-08",
+   "note": "Listed under \"Zoho Sign, as a part of Zoho, has received the following security and privacy certifications\", so it is a Zoho-level claim."
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Adobe Acrobat Sign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "Customers that license any Adobe HIPAA-Ready Service to process PHI must have the correct license and a signed BAA with Adobe.",
+   "url": "https://www.adobe.com/trust/compliance/hipaa-hds/hipaa-ready.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "airSlate SignNow",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "To request a BAA, simply reach out to SignNow’s support or sales team after upgrading to a corporate plan.",
+   "url": "https://www.signnow.com/help/hipaa-compliance-guide",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Anvil",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "Fully HIPAA compliant and maintain Business Associate Agreements (BAAs) to ensure the highest standards of protection for sensitive health information.",
+   "url": "https://www.useanvil.com/products/workflows/features/security-and-compliance/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "BoldSign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "HIPAA support comes with yearly Business and Premium plans. An Account Admin accepts the business associate agreement (BAA) in Settings, under Compliance, which turns on HIPAA mode for the whole organization.",
+   "url": "https://boldsign.com/hipaa-overview/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Docusign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "HIPAA support through BAA",
+   "url": "https://ecom.docusign.com/en-US/plans-and-pricing/esignature",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Dropbox Sign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "Dropbox Sign supports HIPAA compliance for customers who are on an annual Standard or Premium plan, have a signed Business Associate Agreement (BAA), and meet the minimum contract value.",
+   "url": "https://help.dropbox.com/security/dropbox-sign-hipaa-compliance",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Ontra",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Scrive",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Signable",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignRequest",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "SignWell",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "SignWell signs a Business Associate Agreement (BAA) with customers on paid plans at no extra cost, so your organization can send and sign documents that contain protected health information (PHI).",
+   "url": "https://www.signwell.com/security/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Xodo Sign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "Your organization must sign a Business Associate Agreement (BAA) with Xodo Sign before handling protected health information (PHI) through the platform.",
+   "url": "https://eversign.com/features/validity-compliance",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "nda-esignature",
+   "vendor": "Zoho Sign",
+   "need": "hipaa-baa",
+   "level": "stated_baa",
+   "quote": "HIPAA requires Covered Entities to sign a Business Associate Agreement (BAA) with its Business Associates. You can request our BAA template by sending an email to legal@zohocorp.com.",
+   "url": "https://www.zoho.com/sign/compliance-with-hipaa.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "published-price",
+   "level": "unreadable",
+   "quote": "",
+   "url": "https://blackboiler.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "ContractKen Pricing: Starts at $119/user/month.",
+   "url": "https://www.contractken.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "On average, Harvey costs several hundred dollars per user per month. Pricing depends on the number of seats, which products you deploy, and contract terms. Contact sales for a quote for your team.",
+   "url": "https://help.harvey.ai/articles/harvey-faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Tell us about your team and we'll put together a quote.",
+   "url": "https://www.legalontech.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "We provide flexible pricing for teams of all sizes. Get a custom quote for the people and work you want to support.",
+   "url": "https://spellbook.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "$450 /user/month Five-user minimum · $27,000 standard annual minimum · billed annually",
+   "url": "https://www.termscout.com/termscout-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "From £15,000 / per year Professional For SME legal teams For teams who review under 50 contracts a month",
+   "url": "https://www.thoughtriver.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "A credit card is required to start the seven day trial.",
+   "url": "https://blackboiler.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "We offer a free, 14 day, guided trial for all customers.",
+   "url": "https://www.contractken.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Schedule a demo with our team to see Diligen in action and discuss your use case.",
+   "url": "https://www.diligen.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a demo",
+   "url": "https://www.ebrevia.com/contract-analyzer",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Most teams start with a demo from Harvey's sales team on their own kind of work, followed by a quote for their team.",
+   "url": "https://help.harvey.ai/articles/harvey-faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request Demo",
+   "url": "https://www.ivo.ai/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a demo",
+   "url": "https://www.lawgeex.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "One fixed fee a month covers up to 5 users, with every feature. Book a call for a quote.",
+   "url": "https://leela.works/faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a Demo",
+   "url": "https://www.legalontech.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a demo",
+   "url": "https://legora.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a Demo",
+   "url": "https://www.luminance.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start free trial",
+   "url": "https://spellbook.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Benchmark a supplier agreement with Certify® or explore independent TrustMark™ certification of your own qualifying agreement version. For a guided walkthrough, book a demo.",
+   "url": "https://www.termscout.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start your free 28-day trial today!",
+   "url": "https://www.thoughtriver.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "Your contracts, playbooks, redlines, and negotiation positions are not used to train models or to improve BlackBoiler for other companies.",
+   "url": "https://blackboiler.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "No. Your documents, prompts, and outputs are never used to train or fine‑tune any public or shared model. They remain your property.",
+   "url": "https://www.contractken.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "no-training",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "no-training",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "We don’t use inputs, outputs, or uploaded documents to train underlying models.",
+   "url": "https://www.harvey.ai/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "We never train AI models on customer data.",
+   "url": "https://www.ivo.ai/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "no-training",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "Your documents are not used to train shared or public models.",
+   "url": "https://leela.works/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "Your data is never used to train third-party foundational models.",
+   "url": "https://www.legalontech.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "Legora will not use your data to train or fine tune any AI models.",
+   "url": "https://legora.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "no-training",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "Customer Data transmitted to Third Party LLMs via the Spellbook AI Platform will not be used to train, improve, or develop the AI models of those Third Party LLMs.",
+   "url": "https://spellbook.com/legal/terms-of-service",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "no-training",
+   "level": "stated",
+   "quote": "It will not use non-public Customer Content or non-public Customer-Specific Outputs to pre-train, train, fine-tune, or otherwise update the parameters of a foundation or general-purpose AI model, and will not permit its service providers to do so.",
+   "url": "https://www.termscout.com/terms-conditions",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "no-training",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "data-location",
+   "level": "stated_choice",
+   "quote": "Primary hosting is on AWS. We can provide EU/US data residency on request and share our current sub‑processor list.",
+   "url": "https://www.contractken.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "https://www.ebrevia.com/privacy-policy",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "data-location",
+   "level": "stated_choice",
+   "quote": "For customers with requirements or preferences for data localization we offer processing in the EU and Switzerland or Australia.",
+   "url": "https://www.harvey.ai/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "https://www.lawgeex.com/privacy-policy/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "data-location",
+   "level": "stated_choice",
+   "quote": "In the United States by default. Regional residency is available for enterprise deployments on request.",
+   "url": "https://leela.works/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "data-location",
+   "level": "stated_location",
+   "quote": "LegalOn is hosted in the US on Amazon Web Services (AWS) and Google Cloud Platform (GCP), which provide state-of-the-art physical data center security and environmental controls.",
+   "url": "https://www.legalontech.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "data-location",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "data-location",
+   "level": "stated_location",
+   "quote": "Microsoft Azure UK Authorised Users GDPR Name, IP address, email, and any personal data in uploaded contracts",
+   "url": "https://www.thoughtriver.com/data-processing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Yes. BlackBoiler is SOC 2 Type II certified. Qualified prospective customers may request BlackBoiler's SOC 2 report through the sales or security review process.",
+   "url": "https://blackboiler.com/security/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "We are in the process of acquiring SOC 2 certification and latest report available under NDA. We align with ISO 27001/27701 controls and share our security white‑paper on request.",
+   "url": "https://www.contractken.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "eBrevia is independently certified for SOC 1 and SOC 2, demonstrating our commitment to rigorous controls around data security, availability, and confidentiality.",
+   "url": "https://www.ebrevia.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Harvey undergoes annual SOC 2 Type II and ISO 27001 audits to validate these controls.",
+   "url": "https://www.harvey.ai/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Ivo maintains industry-recognized certifications including SOC 2 Type II and ISO 27001.",
+   "url": "https://www.ivo.ai/faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "LegalOn is SOC 2 Type II certified, demonstrating the effectiveness of our security controls.",
+   "url": "https://www.legalontech.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "An independent auditor has tested our security controls over time and issued a SOC 2 Type II report on controls relevant to Security.",
+   "url": "https://legora.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Luminance undergoes regular SOC 2 Type II examinations to provide ongoing independent assurance over controls related to security, availability, and confidentiality.",
+   "url": "https://www.luminance.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Enterprise-grade security for law firms and in-house legal teams SOC 2 Type II",
+   "url": "https://spellbook.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "BlackBoiler",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ContractKen",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Diligen",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "eBrevia",
+   "need": "hipaa-baa",
+   "level": "stated_hipaa",
+   "quote": "We maintain full compliance with major global data protection frameworks, including: GDPR General Data Protection Regulation HIPAA Health Insurance Portability and Accountability Act",
+   "url": "https://www.ebrevia.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Harvey",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Ivo",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Lawgeex",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Leela",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "LegalOn",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Legora",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Luminance",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "Spellbook",
+   "need": "hipaa-baa",
+   "level": "stated_hipaa",
+   "quote": "Enterprise-grade security for law firms and in-house legal teams SOC 2 Type II HIPAA",
+   "url": "https://spellbook.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "TermScout",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "contract-review-ai",
+   "vendor": "ThoughtRiver",
+   "need": "hipaa-baa",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Contact our sales team for more information and tailored pricing options",
+   "url": "https://dealroom.net/products/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Contact for pricing",
+   "url": "https://www.eknow.com/faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a demo",
+   "url": "https://dealroom.net/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a Demo",
+   "url": "https://devensoft.com/platform/due-diligence",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a Demo",
+   "url": "https://www.eknow.com/faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a demo",
+   "url": "https://www.midaxo.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "built-in-data-room",
+   "level": "stated",
+   "quote": "DealRoom's data room is part of the diligence workflow rather than a separate document store.",
+   "url": "https://dealroom.net/product/virtual-data-room",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "built-in-data-room",
+   "level": "stated",
+   "quote": "Centralized, secure portal for managing all due diligence documents and requests.",
+   "url": "https://devensoft.com/platform/due-diligence",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "built-in-data-room",
+   "level": "stated",
+   "quote": "Yes. EKNOW M&A Software Tools includes a Data Room which can be shared securely with external stakeholders.",
+   "url": "https://www.eknow.com/faq",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "built-in-data-room",
+   "level": "stated",
+   "quote": "Manage documents, tasks, and risks in one smart VDR. Run multiple diligence processes in parallel and keep every stakeholder aligned.",
+   "url": "https://www.midaxo.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "diligence-requests",
+   "level": "stated",
+   "quote": "Create, assign, and track diligence requests efficiently, ensuring no task is overlooked.",
+   "url": "https://dealroom.net/product/diligence",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "diligence-requests",
+   "level": "stated",
+   "quote": "Automatic updates on request status with support for multiple submission rounds.",
+   "url": "https://devensoft.com/platform/due-diligence",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "diligence-requests",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "diligence-requests",
+   "level": "stated",
+   "quote": "Request lists, review documents, track risks, and handle Q&A in a secure VDR, with every finding tied to an owner and ready to carry into integration.",
+   "url": "https://www.midaxo.com/platform/m-a-due-diligence",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "integrations",
+   "level": "names_systems",
+   "quote": "Integrations • Outlook, Gmail • Pitchbook, Apollo",
+   "url": "https://dealroom.net/products/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "integrations",
+   "level": "api_only",
+   "quote": "DevenConnect API",
+   "url": "https://devensoft.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "integrations",
+   "level": "api_only",
+   "quote": "Most future-proof with comprehensive functionality and API",
+   "url": "https://www.eknow.com/feature-highlights/advantages",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "integrations",
+   "level": "names_systems",
+   "quote": "Midaxo integrations connect tools like Pitchbook, Salesforce, Outlook, Sharepoint, Teams to help supercharge your workflow.",
+   "url": "https://www.midaxo.com/platform/third-party-integrations",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "DealRoom",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Assurance. SOC 2 Type II report covering Security, based on an independent audit.",
+   "url": "https://dealroom.net/trust/overview",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Devensoft",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Devensoft is ISO 27001 compliant and SOC 2 Type II audited annually.",
+   "url": "https://devensoft.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "deal-management",
+   "vendor": "EKNOW",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": "The platform security page names SOC 2 audits of the US data centers it uses, not a report of its own."
+  },
+  {
+   "category": "deal-management",
+   "vendor": "Midaxo",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "SOC2 compliant",
+   "url": "https://www.midaxo.com/security-compliance",
+   "checked": "2026-12-08",
+   "note": "Worded 'SOC2 compliant'; the report type is not stated."
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request Demo",
+   "url": "https://www.mergerware.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "synergy-tracking",
+   "level": "stated",
+   "quote": "Tracking value and financial synergy are key to a successful integration. MergerWare’s tools help define and track target outcomes.",
+   "url": "https://www.mergerware.com/solution/post-merger-integration-pmi/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "integration-templates",
+   "level": "stated",
+   "quote": "Access extensive templates for all phases of the deal. Create custom playbooks or upload your own, save existing processes for future use, standardizing your M&A.",
+   "url": "https://www.mergerware.com/solution/post-merger-integration-pmi/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "integrations",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": "The security FAQ says integration with other products is not a default feature and can be added as configuration support."
+  },
+  {
+   "category": "post-merger-integration",
+   "vendor": "MergerWare",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": "The security page names SOC reports of its hosting provider, AWS, not its own."
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": "The home page describes annual subscription pricing with unlimited usage, without a figure."
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a demo",
+   "url": "https://imanage.com/imanage-products/legal-transaction-management/closing-folders/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a Demo",
+   "url": "https://www.litera.com/capabilities/close",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Book a Demo",
+   "url": "https://simplyagree.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "signature-packets",
+   "level": "stated",
+   "quote": "Unique Signatures AI technology automatically identifies every signature page and assigns them to the correct party.",
+   "url": "https://imanage.com/imanage-products/legal-transaction-management/closing-folders/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "signature-packets",
+   "level": "stated",
+   "quote": "Assemble signature packets, track signers in real time, and generate a formatted closing set and book automatically, so the final stretch stops being the bottleneck.",
+   "url": "https://www.litera.com/capabilities/close",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "signature-packets",
+   "level": "stated",
+   "quote": "Automate the entire signature packet process—from creation to collection.",
+   "url": "https://simplyagree.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "closing-set",
+   "level": "stated",
+   "quote": "Closing Folders pulls together all the closing versions in your deal and creates a branded, hyperlinked closing book in seconds.",
+   "url": "https://closingfolders.com/product/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "closing-set",
+   "level": "stated",
+   "quote": "Instant, perfectly formatted closing sets and books in minutes",
+   "url": "https://www.litera.com/capabilities/close",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "closing-set",
+   "level": "stated",
+   "quote": "Deliver closing books at closing with automated compilation and index building.",
+   "url": "https://simplyagree.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "esign-integration",
+   "level": "names_esign",
+   "quote": "Closing Folders also fully integrates with DocuSign or OneSpan accounts, and supports the signature workflow process for wet-ink signatures, as well as any other e-signature platform your organization may be using.",
+   "url": "https://imanage.com/imanage-products/legal-transaction-management/closing-folders/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "esign-integration",
+   "level": "names_esign",
+   "quote": "Microsoft 365, SharePoint, iManage, NetDocuments, DocuSign",
+   "url": "https://www.litera.com/capabilities/close",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "esign-integration",
+   "level": "names_esign",
+   "quote": "Powered by DocuSign for a signing experience everyone recognizes.",
+   "url": "https://simplyagree.com/features/electronic-signing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Closing Folders",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "iManage is certified and independently audited for the following standards: ISO 27001, ISO 27701, ISO 27017, ISO 27018, ISO 22301, SOC 2 Type II, SOC 2+, SOC 3 and CSA STAR Level 2 (Gold Level).",
+   "url": "https://imanage.com/imanage-products/the-imanage-platform/security/",
+   "checked": "2026-12-08",
+   "note": "Stated by the owner, iManage, on its platform security page; the page does not say whether Closing Folders is in scope."
+  },
+  {
+   "category": "closing-management",
+   "vendor": "Litera Transact",
+   "need": "soc2-report",
+   "level": "unreadable",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "closing-management",
+   "vendor": "SimplyAgree",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Accredited SOC 2 II audits, regular pen testing, and ongoing third-party monitoring validate our security posture.",
+   "url": "https://simplyagree.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "BNY",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Computershare",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Escrow.com",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "1.0% ($12,000.00 minimum)",
+   "url": "https://www.escrow.com/fee-calculator",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Fortis Advisors",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "J.P. Morgan Escrow Services",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "SRS Acquiom",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "U.S. Bank Global Corporate Trust",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Wilmington Trust",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "BNY",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "Gain independent escrow account management for M&A, litigation, project finance and capital markets with multicurrency, cross-border and conditional disbursements.",
+   "url": "https://www.bny.com/corporate/global/en/solutions/platforms/conventional-trust-solutions/escrow-specialty-solutions.html",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Computershare",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "From straightforward escrows to sophisticated financing and M&A structures, Computershare delivers escrow and paying agent services backed by local presence in Canada, global reach, and bilingual support in English and French.",
+   "url": "https://www.computershare.com/ca/en/business/corporate-trust/escrow-services",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent and paying agent."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Escrow.com",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "As a trusted third party to your acquisition transaction, Escrow.com ensures the Buyer puts up the cash for the acquisition while also giving them time to inspect and approve the acquired assets.",
+   "url": "https://www.escrow.com/partners/landing/microacquire",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Fortis Advisors",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "We are the shareholder representative on some of the largest private M&A deals ever.",
+   "url": "https://www.fortisrep.com/",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: shareholder representative."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "J.P. Morgan Escrow Services",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "We offer a range of escrow services to support M&A transactions around the globe, including Holdback Escrows, Good Faith Deposits and Paying Agent Services.",
+   "url": "https://www.jpmorgan.com/payments/solutions/escrow-services",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent and paying agent."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "SRS Acquiom",
+   "need": "roles-covered",
+   "level": "all_three",
+   "quote": "SRS Acquiom acts as escrow and payment administrator on behalf of the parties in merger and acquisition transactions.",
+   "url": "https://www.srsacquiom.com/support-faq/",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent, paying agent and shareholder representative."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "U.S. Bank Global Corporate Trust",
+   "need": "roles-covered",
+   "level": "some",
+   "quote": "At U.S. Bank, we offer comprehensive solutions for all your M&A escrow needs.",
+   "url": "https://www.usbank.com/corporate-and-commercial-banking/insights/credit-finance/mergers-acquisitions/simplifying-the-ma-escrow-process.html",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Wilmington Trust",
+   "need": "roles-covered",
+   "level": "all_three",
+   "quote": "Your escrow and paying agent needs are serviced entirely by one cohesive and collaborative team of in-house specialists to help structure and affect a successful exchange.",
+   "url": "https://www.wilmingtontrust.com/corporate-institutional/capital-markets-agency-services/mergers-acquisitions/escrow-agent",
+   "checked": "2026-12-08",
+   "note": "Roles named on the pages checked: escrow agent, paying agent and shareholder representative (the last in the U.S. only, through WT Representative, LLC)."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "BNY",
+   "need": "payee-portal",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Computershare",
+   "need": "payee-portal",
+   "level": "stated",
+   "quote": "Online portal for receiving proceeds, providing shareholder acknowledgments, and verifying shareholder tax status, available 24/7",
+   "url": "https://www.computershare.com/us/business/corporate-trust/business-escrow",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Escrow.com",
+   "need": "payee-portal",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Fortis Advisors",
+   "need": "payee-portal",
+   "level": "stated",
+   "quote": "Securityholders can securely manage their information online, with the ability to update their method of payment (Fedwire, ACH or check), contact and address, or tax information, as well as view their deal payment status, all within PNC PAID.",
+   "url": "https://www.fortisrep.com/payments",
+   "checked": "2026-12-08",
+   "note": "Described on the firm's own payments page as part of PNC Bank's payments service."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "J.P. Morgan Escrow Services",
+   "need": "payee-portal",
+   "level": "stated",
+   "quote": "Now shareholders submit and validate information online, securely and confidently, speeding up the process and reducing errors and administrative headaches.",
+   "url": "https://www.jpmorgan.com/payments/solutions/escrow-services",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "SRS Acquiom",
+   "need": "payee-portal",
+   "level": "stated",
+   "quote": "SRS Acquiom Clearinghouse is a secure, online platform where you complete your Letter of Transmittal (LOT) in order to receive a payment related to your transaction for which SRS Acquiom has been hired as payments administrator.",
+   "url": "https://www.srsacquiom.com/support-faq/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "U.S. Bank Global Corporate Trust",
+   "need": "payee-portal",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Wilmington Trust",
+   "need": "payee-portal",
+   "level": "stated",
+   "quote": "FastTrack is Wilmington Trust's proprietary paying agent portal, created to handle the complexities of payment processing in M&A deals. With FastTrack, you benefit from a secure online environment that collects payment information from security holders, and supports timely and accurate fund transfers.",
+   "url": "https://www.wilmingtontrust.com/institutional-client-services/corporate-trust/mergers-acquisitions/payment-processing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "BNY",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Computershare",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Escrow.com",
+   "need": "online-start",
+   "level": "stated",
+   "quote": "Start a Transaction",
+   "url": "https://www.escrow.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Fortis Advisors",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "J.P. Morgan Escrow Services",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "SRS Acquiom",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "U.S. Bank Global Corporate Trust",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Wilmington Trust",
+   "need": "online-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "BNY",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "Gain independent escrow account management for M&A, litigation, project finance and capital markets with multicurrency, cross-border and conditional disbursements.",
+   "url": "https://www.bny.com/corporate/global/en/solutions/platforms/conventional-trust-solutions/escrow-specialty-solutions.html",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Computershare",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "Unlike many banks, we can hold and distribute your escrow funds directly in foreign currencies and with support in your local time zone.",
+   "url": "https://www.computershare.com/us/business/corporate-trust/business-escrow",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Escrow.com",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "Fees for transactions in Euros",
+   "url": "https://www.escrow.com/fee-calculator",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Fortis Advisors",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "By partnering with PNC’s institutional Foreign Exchange desk, PNC’s payments solution provides a trouble-free payments process for cross-border transactions with the ability to make payments in foreign currencies at no additional cost.",
+   "url": "https://www.fortisrep.com/payments",
+   "checked": "2026-12-08",
+   "note": "Described on the firm's own payments page as part of PNC Bank's payments service."
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "J.P. Morgan Escrow Services",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "We offer a sophisticated level of in-country support along with foreign exchange services in 120 currencies.",
+   "url": "https://www.jpmorgan.com/payments/solutions/escrow-services",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "SRS Acquiom",
+   "need": "multi-currency",
+   "level": "stated",
+   "quote": "Send seller payments, debt payoffs, and transaction expenses in 130+ global currencies.",
+   "url": "https://www.srsacquiom.com/solutions/m-a-payments-escrows/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "U.S. Bank Global Corporate Trust",
+   "need": "multi-currency",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "escrow-paying-agent",
+   "vendor": "Wilmington Trust",
+   "need": "multi-currency",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "0-25 Stakeholders: $1,200 per year",
+   "url": "https://astrella.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Grant options with e-sign $ 1000 annually",
+   "url": "https://www.cakeequity.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Premium Cap Table Pay per stakeholder $2 /month*",
+   "url": "https://eqvista.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "Starts at €5k/year",
+   "url": "https://ledgy.com/company-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "We work with your team to find a price, plan and solution that fits your needs.",
+   "url": "https://www.optioincentives.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Email us at stockplans@empower.com for detailed pricing information or schedule a demo below.",
+   "url": "https://www.optiontrax.com/get-pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "$3,000/Year",
+   "url": "https://www.qapita.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "published-price",
+   "level": "lists_prices",
+   "quote": "£225",
+   "url": "https://www.vestd.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Custom Pricing",
+   "url": "https://www.xumane.com/plans-and-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "free-start",
+   "level": "trial",
+   "quote": "Try Astrella free and see why our platform is loved by so many.",
+   "url": "https://astrella.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Free Cap table, up to 5 stakeholders $0 Start free",
+   "url": "https://www.cakeequity.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Freemium Cap Table Completely Free $0",
+   "url": "https://eqvista.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Free",
+   "url": "https://ledgy.com/company-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "free-start",
+   "level": "free_plan",
+   "quote": "Free",
+   "url": "https://www.qapita.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "free-start",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "BOOK A DEMO",
+   "url": "https://astrella.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Start free No credit card required",
+   "url": "https://www.cakeequity.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Get Cap Table - It’s free! No credit card required",
+   "url": "https://eqvista.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Talk to us",
+   "url": "https://www.jpmorganworkplacesolutions.com/cap-table-management/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "self-serve",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Let’s Start the Conversation",
+   "url": "https://www.morganstanley.com/atwork/cap-table-management",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Request a demo",
+   "url": "https://www.optioincentives.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Get a Demo",
+   "url": "https://www.optiontrax.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "self-serve",
+   "level": "yes",
+   "quote": "Sign up for Free",
+   "url": "https://www.qapita.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "self-serve",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "self-serve",
+   "level": "sales_only",
+   "quote": "Contact US",
+   "url": "https://www.xumane.com/plans-and-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "Bundle your “independent” 409A valuation with your annual software license to simplify your financial requirements.",
+   "url": "https://astrella.com/409a-valuations/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "409A Valuations available Add on to any plan for only $1,500 (using toggle above).",
+   "url": "https://www.cakeequity.com/pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "409A Valuation and Equity Management Platform for Every Company From Startup to Pre-IPO",
+   "url": "https://eqvista.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "We can support 409a valuations for determining fair market value (FMV) for stock options and other equity-based compensation.",
+   "url": "https://www.jpmorganworkplacesolutions.com/cap-table-management/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "Request HMRC (EMI and CSOP) and 409A valuations from Ledgy’s independent valuation partners, and keep the supporting data and documents in one place.",
+   "url": "https://ledgy.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "409A Valuation",
+   "url": "https://www.morganstanley.com/atwork/cap-table-management",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "409A valuation and US GAAP.",
+   "url": "https://www.optioincentives.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "OptionTrax is a proud partner of the certified accounting firm Economics Partners, thought leaders in the 409A space",
+   "url": "https://www.optiontrax.com/services/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "Every 409A valuation we deliver is CFA-signed and built to hold up with the auditors who'll actually review it.",
+   "url": "https://www.qapita.com/equity-management/409a-valuations",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "valuation-409a",
+   "level": "stated",
+   "quote": "All share scheme plans include valuations; how many depends on your chosen plan. 409A valuations come at an additional cost.",
+   "url": "https://www.vestd.com/service/valuations",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "valuation-409a",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "transfer-agent",
+   "level": "stated",
+   "quote": "Eqvista Inc. is registered with the U.S. Securities and Exchange Commission as a Transfer Agent under Section 3(a)(25) and Section 17A of the Securities Exchange Act of 1934.",
+   "url": "https://eqvista.com/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "transfer-agent",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Astrella",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Cake Equity",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "SOC 2 certification means an independent auditor has tested the controls used to protect customer data against the AICPA's Trust Services Criteria. Certification in progress.",
+   "url": "https://www.cakeequity.com/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Eqvista",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "J.P. Morgan Workplace Solutions",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Ledgy",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Ledgy holds SOC 1 Type II and SOC 2 Type II reports and ISO 27001 certification, complies with GDPR and runs annual CREST-certified penetration testing.",
+   "url": "https://ledgy.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Morgan Stanley at Work",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-11-07",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Optio Incentives",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "SOC 1 & SOC 2 Certified",
+   "url": "https://www.optioincentives.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "OptionTrax",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Qapita",
+   "need": "soc2-report",
+   "level": "unreadable",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Vestd",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "equity-management",
+   "vendor": "Xumane",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "Stay rest assured about data privacy since we adhere to ISO 27001, SOC2, and GDPR standards",
+   "url": "https://www.xumane.com/cap-table-management",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "published-price",
+   "level": "unreadable",
+   "quote": "",
+   "url": "https://www.factset.com/factset-pricing",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "published-price",
+   "level": "quote_only",
+   "quote": "Quantium is priced by proposal, based on the fund families and entities in scope, the modules you choose, your data sources and how implementation is run.",
+   "url": "https://quantium.pe/pricing/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "published-price",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "company-portal",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "company-portal",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Design bespoke surveys, tag questions to one or more frameworks, and collect responses directly from portfolio companies.",
+   "url": "https://www.chronograph.pe/general-partners/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Portfolio companies submit documents with ease.",
+   "url": "https://www.factset.com/marketplace/catalog/product/ai-doc-ingest-for-cobalt",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Through this secure investee portal you can utilize an excel-based process and plugin to collect data directly from portfolio companies.",
+   "url": "https://www.efront.com/en/alternative-investment-software/efront-portfolio-monitoring",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Senders see what’s due and upload in their own format.",
+   "url": "https://www.lumonic.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Request financial statements, budgets, KPIs and supporting documents from portfolio companies.",
+   "url": "https://quantium.pe/solutions/portfolio-management-software/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "The company portal is designed for ease of use.",
+   "url": "https://standardmetrics.io/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "company-portal",
+   "level": "stated",
+   "quote": "Invite portfolio companies into a secure reporting portal to submit standardized KPI values directly.",
+   "url": "https://vestberry.com/data-collection",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "free-for-companies",
+   "level": "stated",
+   "quote": "Yes, Standard Metrics is completely free for portfolio companies.",
+   "url": "https://standardmetrics.io/faq/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "free-for-companies",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "It extracts and structures hundreds of financial and operational data points from PDFs, spreadsheets, emails, KPI packs, reporting documents, and more.",
+   "url": "https://www.73strings.com/solutions/extract/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "document-extraction",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "document-extraction",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "AI Doc Ingest for Cobalt Portfolio Monitoring is an add-on feature for GPs that extracts, normalizes, and maps financial data directly from source documents of any format.",
+   "url": "https://www.factset.com/marketplace/catalog/product/ai-doc-ingest-for-cobalt",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "document-extraction",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "Forward any statement, scans included. Lumonic extracts every number and flags what changed, new values in green and restatements in orange.",
+   "url": "https://www.lumonic.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "AI-assisted extraction works on supported Excel and PDF formats, and every extracted figure is reviewed before it is used.",
+   "url": "https://quantium.pe/solutions/portfolio-management-software/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "Our highly-accurate AI Agent extracts financial data from board decks and financial statements with a human QA layer for audit-grade accuracy.",
+   "url": "https://standardmetrics.io/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "document-extraction",
+   "level": "stated",
+   "quote": "Upload financial statements, board decks, or KPI spreadsheets. Our AI identifies, extracts, and maps the right metrics automatically.",
+   "url": "https://vestberry.com/data-collection",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Deliver accurate, decision-ready reports to LPs and deal teams at the frequency they need, without rebuilding reports from scratch each quarter.",
+   "url": "https://www.73strings.com/solutions/monitor/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Allvue’s Portfolio Monitoring solution is designed to support ILPA reporting templates, including the updated ILPA GP-LP Reporting Framework released in January 2025.",
+   "url": "https://www.allvuesystems.com/solutions/portfolio-monitoring/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Respond to Limited Partner and other data requests at speed: quickly build a custom query or use Chronograph’s robust Excel toolset to pre-populate existing templates.",
+   "url": "https://www.chronograph.pe/general-partners/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Automated reporting standardizes data across sources, delivering customized, professional, and flexible LP reports with minimal manual effort.",
+   "url": "https://www.factset.com/marketplace/catalog/product/portfolio-monitoring-platform",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Leverage eFront Portfolio Monitoring’s automated report generator to quickly and easily share information with your LPs, regardless of whether they use IDS, AltExchange compliant, or customized templates.",
+   "url": "https://www.efront.com/en/alternative-investment-software/efront-portfolio-monitoring",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Letters and LP data requests pull from validated numbers.",
+   "url": "https://www.lumonic.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Industry-Standard Investor Reports: Generate ILPA-compliant capital notices, PCAP reports, and Schedule of Investments easily.",
+   "url": "https://quantium.pe/solutions/investor-reporting/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Yes, reports and analysis created with Standard Metrics are often leveraged by investment firms who want to share qualitative and quantitative updates to their LPs.",
+   "url": "https://standardmetrics.io/faq/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "lp-reporting",
+   "level": "stated",
+   "quote": "Generate customized and branded LP reports instantly without errors or formatting hassles through Excel.",
+   "url": "https://vestberry.com/reporting-audits",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "73 Strings",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "The platform is SOC 1 and SOC 2 Type 2 certified.",
+   "url": "https://www.73strings.com/ai/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Allvue",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "We are pleased to announce that Allvue has successfully completed its 2025 SOC 1 Type II and SOC 2 Type II examinations.",
+   "url": "https://trust.allvuesystems.com/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Chronograph",
+   "need": "soc2-report",
+   "level": "soc2_other",
+   "quote": "Chronograph has completed SOC 1 Type I and SOC 2 Type I examinations as of September 30th, 2025, with the SOC 2 report covering the Security and Availability Trust Services Criteria.",
+   "url": "https://trust.chronograph.pe/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Cobalt",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "eFront",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Lumonic",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "In December 2023, Lumonic received the SOC 2 Type II certification by the reputable firm Advantage Partners.",
+   "url": "https://www.lumonic.com/footer/security",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Quantium",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "SOC 2 Type II audit by an independent CPA firm: no exceptions noted",
+   "url": "https://quantium.pe/compliance-data-security/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Standard Metrics",
+   "need": "soc2-report",
+   "level": "type2",
+   "quote": "Our security and data privacy processes have been independently assessed by third party firms in accordance with SOC 2 Type II and GDPR to ensure our operations uphold industry standards and best practices.",
+   "url": "https://standardmetrics.io/security/",
+   "checked": "2026-12-08",
+   "note": ""
+  },
+  {
+   "category": "portfolio-monitoring",
+   "vendor": "Vestberry",
+   "need": "soc2-report",
+   "level": "not_stated",
+   "quote": "",
+   "url": "",
+   "checked": "2026-12-08",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+category,vendor,owner,website,pricing_state,lowest_listed_price,lowest_listed_currency,lowest_listed_unit,lowest_listed_billing,free_plan,free_trial,free_option_label,signup,security_claims,pricing_url,checked
+deal-crm,4Degrees,,https://www.4degrees.ai/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.4degrees.ai/pricing,2026-12-08
+deal-crm,Affinity,,https://www.affinity.co/,lists_prices,2000,USD,per user per year,billed annually,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; ISO/IEC 27701,https://www.affinity.co/product/affinity-pricing,2026-12-08
+deal-crm,Altvia,,https://altvia.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+deal-crm,DealCloud,Intapp,https://www.intapp.com/dealcloud/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2; SOC 1; ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; ISO/IEC 27701,,2026-12-08
+deal-crm,Edda,,https://edda.co/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://edda.co/pricing/,2026-12-08
+deal-crm,Navatar,,https://www.navatargroup.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+nda-esignature,Adobe Acrobat Sign,Adobe,https://www.adobe.com/sign.html,unreadable,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II; SOC 3; ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; FedRAMP Tailored,https://www.adobe.com/acrobat/business/pricing-plans.html,2026-12-08
+nda-esignature,airSlate SignNow,airSlate,https://www.signnow.com/,unreadable,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II; HIPAA BAA available (corporate plans),https://www.signnow.com/pricing,2026-12-08
+nda-esignature,Anvil,,https://www.useanvil.com/,lists_prices,99,USD,per month,"monthly (page toggle; annual says 'Save 20%', annual figure not shown for this plan)",yes,not_stated,Free plan,yes,SOC 2 Type II,https://www.useanvil.com/pricing/,2026-12-08
+nda-esignature,BoldSign,Syncfusion,https://boldsign.com/,lists_prices,5,USD,per user per month,billed yearly,yes,yes,Free plan and Free trial,yes,SOC 2 Type II,https://boldsign.com/electronic-signature-pricing/,2026-12-08
+nda-esignature,Docusign,,https://www.docusign.com/,lists_prices,11,USD,per month,Annual | Billed monthly (annual commitment of $132),not_stated,yes,Free trial,yes,"SOC 2 Type II; SOC 1 Type II; ISO/IEC 27001, 27017, 27018; FedRAMP; HIPAA BAA",https://ecom.docusign.com/en-US/plans-and-pricing/esignature,2026-12-08
+nda-esignature,Dropbox Sign,Dropbox,https://sign.dropbox.com/,lists_prices,15,USD,per month,$180 USD billed yearly,yes,yes,Free plan and Free trial,yes,SOC 2 Type II; ISO/IEC 27001,https://sign.dropbox.com/products/dropbox-sign/pricing,2026-12-08
+nda-esignature,Ontra,,https://www.ontra.ai/,lists_prices,2000,USD,monthly minimum fee,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001; ISO/IEC 42001,https://www.ontra.ai/products/pricing/,2026-12-08
+nda-esignature,Scrive,,https://www.scrive.com/,lists_prices,21,EUR,per user per month,billed annually,not_stated,yes,Free trial,yes,ISO/IEC 27001,https://www.scrive.com/pricing/esign-online,2026-12-08
+nda-esignature,Signable,,https://www.signable.com/,lists_prices,40,GBP,"per month, plus VAT",billed annually,not_stated,yes,Free trial,yes,ISO/IEC 27001,https://www.signable.com/plans/,2026-12-08
+nda-esignature,SignRequest,,https://signrequest.com/,lists_prices,9,EUR,per month / 1 user,not stated,yes,yes,Free plan and Free trial,yes,ISO/IEC 27001,https://signrequest.com/en/plans/,2026-12-08
+nda-esignature,SignWell,,https://www.signwell.com/,lists_prices,10,USD,"per month, 1 sender",billed yearly,yes,yes,Free plan and Free trial,yes,SOC 2 Type II; HIPAA BAA available (paid plans),https://www.signwell.com/pricing/,2026-12-08
+nda-esignature,Xodo Sign,eversign GmbH,https://eversign.com/,lists_prices,10,USD,per user per month,billed yearly,yes,yes,Free plan and Free trial,yes,SOC 2 Type II; HIPAA BAA available,https://eversign.com/pricing,2026-12-08
+nda-esignature,Zoho Sign,Zoho,https://www.zoho.com/sign/,lists_prices,10,USD,per user per month,billed annually,yes,yes,Free plan and Free trial,yes,SOC 1 Type II (India data center only); SOC 2 Type II; ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; ISO/IEC 27701; HIPAA BAA available,https://www.zoho.com/sign/pricing.html,2026-12-08
+data-rooms,Admincontrol,Euronext (Euronext Corporate Solutions),https://admincontrol.com,lists_prices,250,GBP,per month,"monthly payment terms, 30 days notice",not_stated,not_stated,Not stated,yes,ISO/IEC 27001:2022; SOC 2 Type II; Cyber Essentials Plus,https://admincontrol.com/virtual-data-room-pricing,2026-12-05
+data-rooms,Ansarada,,https://www.ansarada.com,lists_prices,69,USD,per month,12-month term,not_stated,yes,Free setup period,yes,ISO 27001; SOC 2,https://www.ansarada.com/article/pricing-guide,2026-11-08
+data-rooms,Aversure,,https://www.aversure.com,lists_prices,1450,EUR,per data room (12 months of use included),billed individually,not_stated,not_stated,Not stated,sales_only,,https://www.aversure.com/pricing,2026-12-05
+data-rooms,Beamprobe,,https://beamprobe.com,lists_prices,29,GBP,"per month, flat",monthly,yes,yes,Free plan and Free trial,yes,,https://beamprobe.com/pricing,2026-12-05
+data-rooms,Boundeal,,https://boundeal.com,quote_only,,,,,not_stated,yes,Free trial,yes,,https://boundeal.com/pricing,2026-12-05
+data-rooms,Brainloop,,https://brainloop.com/en/,no_pricing_page,,,,,not_stated,yes,Free trial,not_stated,BSI C5:2020; ISO/IEC 27001,https://www.brainloop.com/en/ (redirects to https://brainloop.com/en/),2026-10-29
+data-rooms,CapLinked,,https://www.caplinked.com,lists_prices,399,USD,per month,billed monthly,not_stated,yes,Free trial,yes,SOC 2 Type II; SOC 2,https://www.caplinked.com/pricing/,2026-11-08
+data-rooms,Clinked,,https://www.clinked.com,lists_prices,719,USD,per month (from),billed monthly,not_stated,yes,Free trial,yes,ISO 27001; SOC 2 Type II (listed as VDR plan feature),https://www.clinked.com/pricing,2026-10-29
+data-rooms,DataRooms.com,,https://www.datarooms.com,lists_prices,299,USD,per month,1-month subscription at the calculator's default selection; multimonth discounts apply for 2 to 12 months,not_stated,yes,Free trial,yes,,https://www.datarooms.com/getting-started/virtual-data-room-pricing.aspx,2026-12-05
+data-rooms,dataroomX,rdts AG,https://www.dataroomx.de,lists_prices,190,EUR,per month,"monthly, cancellable monthly",not_stated,yes,Free trial,yes,,https://www.dataroomx.de/datenraum-preise/,2026-12-05
+data-rooms,Datasite,,https://www.datasite.com,quote_only,,,,,not_stated,yes,Free trial,yes,ISO/IEC 27001; ISO 27017 / 27018 / 27701; ISO/IEC 42001; SOC 2 Type II,https://www.datasite.com/,2026-11-08
+data-rooms,DealDone,,https://www.dealdone.pl,lists_prices,1050,PLN,per month,monthly ('mies.'); discounts stated beyond the third month,not_stated,not_stated,Not stated,sales_only,,https://www.dealdone.pl/cennik,2026-12-05
+data-rooms,DealVDR,Finsight Group Inc. (FINSIGHT),https://dealvdr.com,quote_only,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II,https://dealvdr.com/get-a-quote,2026-12-05
+data-rooms,DeelTrix,,https://deeltrix.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001:2022,https://deeltrix.com/pricing/,2026-12-05
+data-rooms,DFIN Venue,,https://www.dfinsolutions.com/products/venue,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO 27001:2022; HITRUST,https://www.dfinsolutions.com/products/venue,2026-11-08
+data-rooms,Digify,,https://digify.com,lists_prices,140,USD,per month,billed annually,not_stated,yes,Free trial,yes,ISO 27001,https://digify.com/pricing,2026-10-29
+data-rooms,Diligent,,https://www.diligent.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001:2013; SOC 2 Type II,https://www.diligent.com/solutions/transaction-readiness,2026-11-08
+data-rooms,Dillien,,https://dillien.com,lists_prices,600,EUR,per data room per month,billed monthly,not_stated,not_stated,Not stated,yes,ISO/IEC 27001,https://dillien.com/pricing,2026-11-08
+data-rooms,DocKosha,Sublime Innovation Technologies Limited,https://www.dockosha.com,lists_prices,49,USD,per workspace per month,"monthly (annual option shown as 30% off, billed upfront)",yes,yes,Free plan and Free trial,yes,,https://www.dockosha.com/pricing,2026-12-05
+data-rooms,DocSend,,https://www.docsend.com,lists_prices,180,USD,per month,billed annually,not_stated,not_stated,Not stated,not_stated,,https://www.docsend.com/pricing/,2026-10-01
+data-rooms,DocullyVDR,Docully SaaS Technologies Co. LLC,https://docullyvdr.com,quote_only,,,,,not_stated,yes,Free trial,yes,,https://docullyvdr.com/pricing,2026-12-05
+data-rooms,Document Vault,Document Vault System Limited,https://documentvault.uk,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://documentvault.uk/pricing,2026-12-05
+data-rooms,docurex,Biteno GmbH,https://www.docurex.com,quote_only,,,,,not_stated,yes,Free trial,yes,ISO/IEC 27001,https://www.docurex.com/versionen/,2026-12-05
+data-rooms,Drooms,,https://drooms.com,lists_prices,44,EUR,per month,billed annually,yes,not_stated,Free plan (3 data room projects),yes,ISO 27001:2022; ISO 27018:2020,https://drooms.com/en/pricing/ (redirects to https://drooms.com/pricing/),2026-10-29
+data-rooms,DueDash,DueDash Capital Networks GmbH,https://duedash.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,yes,SOC 2,,2026-12-05
+data-rooms,eDataRooms,Docully SaaS Technologies Co. LLC,https://edatarooms.com,lists_prices,100,USD,per data room per month,"monthly, billed in advance",not_stated,yes,Free trial,yes,,https://edatarooms.com/pricing,2026-12-05
+data-rooms,Ellty,,https://www.ellty.com,unreadable,,,,,not_stated,yes,Free trial,yes,,https://www.ellty.com/plans,2026-12-05
+data-rooms,EthosData,,https://www.ethosdata.com,quote_only,,,,,not_stated,yes,Free trial,sales_only,,https://www.ethosdata.com/dataroom-pricing/,2026-11-08
+data-rooms,Firmex,,https://www.firmex.com,quote_only,,,,,not_stated,yes,Free trial,sales_only,SOC 2 Type 2,https://www.firmex.com/pricing/,2026-11-08
+data-rooms,FirmRoom,,https://firmroom.com,lists_prices,395,USD,per month,billed monthly,not_stated,yes,Free trial,yes,SOC 2; ISO/IEC 27001,https://firmroom.com/pricing,2026-11-08
+data-rooms,FirmsData,,https://www.firmsdata.com,quote_only,,,,,not_stated,yes,Free trial,yes,ISO/IEC 27001; SOC 2 Type II,https://www.firmsdata.com/pricing/,2026-12-05
+data-rooms,Fordata,,https://fordatagroup.com,lists_prices,220,EUR,per month,billed annually,not_stated,yes,Free trial,yes,ISO/IEC 27001; ISO 9001,https://fordatagroup.com/pricing/,2026-10-29
+data-rooms,FTAPI,FTAPI Software GmbH,https://www.ftapi.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,BSI C5 Type 2; SOC 2; ISAE 3402,https://www.ftapi.com/preise,2026-12-05
+data-rooms,H1 Vault,,https://vdr.h1.io,lists_prices,49,EUR,per month,"billed annually (€59 shown alongside with ""Save 17%"")",yes,yes,Free plan and Free trial,yes,,https://vdr.h1.io/#pricing,2026-12-05
+data-rooms,Ideals,,https://www.idealsvdr.com,quote_only,,,,,not_stated,yes,Free trial,yes,"SOC 2 & SOC 3; ISO/IEC 27001 (with 27017, 27018, 27701 listed); SOC 2 Type II",https://www.idealsvdr.com/virtual-data-room-pricing/,2026-11-08
+data-rooms,Imprima,,https://www.imprima.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,ISO 27001,https://www.imprima.com/pricing (redirects to https://www.imprima.com/contact/sales),2026-10-29
+data-rooms,Intralinks,,https://www.intralinks.com,quote_only,,,,,not_stated,not_stated,Not stated,not_stated,ISO 27701,https://www.intralinks.com/request-quote,2026-10-01
+data-rooms,Kiteworks,,https://www.kiteworks.com,quote_only,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II; ISO 27001,https://www.kiteworks.com/get-started/,2026-12-05
+data-rooms,LegalTech VDR,リーガルテック株式会社 (LegalTech Inc.),https://www.legaltechvdr.jp,quote_only,,,,,not_stated,yes,Free trial,yes,,https://www.legaltechvdr.jp/price/,2026-12-05
+data-rooms,Lightserve,,https://lightserve.com,lists_prices,49,USD,per month,monthly,no_listed,yes,Free trial,yes,,https://lightserve.com/pricing,2026-12-05
+data-rooms,Mage,,https://www.magelegal.com,promotional_free,,,,,not_stated,yes,Limited-time free offer,yes,SOC 2 Type II,https://www.magelegal.com/,2026-11-08
+data-rooms,Multipartner,Multipartner S.p.A.,https://www.multipartner.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-05
+data-rooms,netfiles,netfiles GmbH,https://www.netfiles.com,quote_only,,,,,not_stated,yes,Free trial,yes,ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; ISO 22301,https://www.netfiles.com/en/data-room/pricing,2026-12-05
+data-rooms,Onehub,,https://www.onehub.com,lists_prices,300,USD,per month,billed annually,no_listed,yes,Free trial,yes,,https://www.onehub.com/pricing,2026-12-05
+data-rooms,Orangedox,"Orangedox Media, Inc.",https://www.orangedox.com,lists_prices,55,USD,per month (1 admin),billed yearly,no_listed,yes,Free trial,yes,,https://www.orangedox.com/pricing,2026-12-05
+data-rooms,Pageform,"Pageform, LLC",https://pageform.io,lists_prices,55,USD,"per month (1 seat, up to 3)",billed yearly,yes,yes,Free plan and Free trial,yes,,https://pageform.io/pricing,2026-12-05
+data-rooms,Papermark,,https://www.papermark.com,lists_prices,99,EUR,per month,billed annually,yes,yes,Free plan (no data rooms listed; 7-day Data Rooms trial),yes,SOC 2 Type II; ISO 27001,https://www.papermark.com/pricing,2026-10-29
+data-rooms,Peony,,https://www.peony.ink,lists_prices,30,USD,per admin per month,billed annually,yes,yes,Free plan (single-file sharing; 7-day Data Room trial),yes,,https://www.peony.ink/pricing,2026-11-08
+data-rooms,Pitchwise,Bantaba AB,https://www.pitchwise.se,lists_prices,17,USD,per month (1 user; $19/month per additional user),billed annually,yes,yes,Free plan and Free trial,yes,,https://www.pitchwise.se/pricing,2026-12-05
+data-rooms,Plox,Respawn Technologies Private Limited,https://www.tryplox.com,lists_prices,65,USD,"per month (flat, 3 seats; additional seats +$20)",billed annually,no_listed,yes,Free trial,yes,,https://www.tryplox.com/pricing,2026-12-05
+data-rooms,Projectfusion,,https://www.projectfusion.com,unreadable,,,,,not_stated,yes,Free trial,yes,ISO/IEC 27001; Cyber Essentials,https://www.projectfusion.com/pricing-virtual-data-rooms/,2026-12-05
+data-rooms,Right2Data,Right2Vote Infotech Private Limited,https://right2data.in,lists_prices,10000,INR,per month (1 data room),monthly,not_stated,not_stated,Not stated,not_stated,ISO/IEC 27001:2022,https://right2data.in/pricing/,2026-12-06
+data-rooms,Safelink,,https://safelinkhub.com,lists_prices,40,GBP,per data room per month,monthly,yes,not_stated,Free plan,yes,ISO/IEC 27001,https://safelinkhub.com/expero-virtual-data-rooms,2026-12-06
+data-rooms,SecureDocs,,https://www.onit.com/products/clm/securedocs/,lists_prices,250,USD,per month,billed annually,not_stated,yes,Free trial,yes,SOC 2 Type 2,https://www.securedocs.com/pricing (redirects to https://www.onit.com/products/clm/securedocs/),2026-10-29
+data-rooms,ShareFile,Progress Software Corporation,https://www.sharefile.com,unreadable,,,,,not_stated,not_stated,Not stated,not_stated,SOC 2 Type II; ISO/IEC 27001,https://www.sharefile.com/plans,2026-12-06
+data-rooms,ShareVault,,https://sharevault.com,quote_only,,,,,not_stated,yes,Free trial,sales_only,,https://www.sharevault.com/pricing (redirects to https://sharevault.com/pricing/),2026-10-29
+data-rooms,SmartRoom,,https://smartroom.com,lists_prices,1000,USD,for the whole term,one-time,not_stated,not_stated,Not stated,sales_only,,https://smartroom.com/,2026-10-29
+data-rooms,SpaceNexus,,https://www.spacenexus.net,quote_only,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II,https://www.spacenexus.net/pricing,2026-12-06
+data-rooms,Sterling,,https://www.sterlingvdr.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001; Cyber Essentials Plus,https://www.sterlingvdr.com/get-a-quote,2026-12-06
+data-rooms,TransfertPro,,https://www.transfertpro.com,lists_prices,12.9,EUR,"per user per month, from, excl. VAT","monthly, no commitment",not_stated,yes,Free trial,yes,CSPN (ANSSI),https://www.transfertpro.com/en/pricing/,2026-12-06
+data-rooms,TrueDataShare,INDUSTRIA Technology UK Limited,https://truedatashare.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-06
+data-rooms,Virtual Vaults,,https://www.virtualvaults.com,lists_prices,452,EUR,per month,12-month term,yes,not_stated,"Free plan (Workspaces, for deal advisors)",sales_only,ISO 27001:2022,https://virtualvaults.com/pricing/ (302 to https://www.virtualvaults.com/data-room-pricing),2026-10-29
+data-rooms,Vitrium,,https://www.vitrium.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.vitrium.com/pricing/,2026-12-06
+data-rooms,Waafir,,https://www.waafir.io,lists_prices,49,USD,per user per month (minimum 25 users),not stated,no_listed,yes,Free trial,yes,,https://www.waafir.io/pricing,2026-12-06
+contract-review-ai,BlackBoiler,,https://blackboiler.com/,unreadable,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II,https://blackboiler.com/pricing/,2026-12-08
+contract-review-ai,ContractKen,,https://www.contractken.com/,lists_prices,119,USD,per user per month,annual billing,not_stated,yes,Free trial,yes,,https://www.contractken.com/pricing,2026-12-08
+contract-review-ai,Diligen,,https://www.diligen.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+contract-review-ai,eBrevia,,https://www.ebrevia.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 (type not named); SOC 1 (type not named),,2026-12-08
+contract-review-ai,Harvey,,https://www.harvey.ai/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001; ISO/IEC 27701; ISO/IEC 42001,https://help.harvey.ai/articles/harvey-faq,2026-12-08
+contract-review-ai,Ivo,,https://www.ivo.ai/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001,,2026-12-08
+contract-review-ai,Lawgeex,,https://www.lawgeex.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001,,2026-12-08
+contract-review-ai,Leela,"Humblepaper, Inc.",https://leela.works/,no_pricing_page,,,,,not_stated,yes,Free trial,sales_only,,,2026-12-08
+contract-review-ai,LegalOn,,https://www.legalontech.com/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001; ISO/IEC 27017,https://www.legalontech.com/pricing,2026-12-08
+contract-review-ai,Legora,,https://legora.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001,,2026-12-08
+contract-review-ai,Luminance,,https://www.luminance.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; ISO/IEC 27001,,2026-12-08
+contract-review-ai,Spellbook,,https://spellbook.com/,quote_only,,,,,not_stated,yes,Free trial,yes,SOC 2 Type II,https://spellbook.com/pricing,2026-12-08
+contract-review-ai,TermScout,,https://www.termscout.com/,lists_prices,450,USD,per user per month,billed annually,not_stated,not_stated,Not stated,sales_only,,https://www.termscout.com/termscout-pricing,2026-12-08
+contract-review-ai,ThoughtRiver,,https://www.thoughtriver.com/,lists_prices,15000,GBP,per year (from),per year,not_stated,yes,Free trial,yes,ISO/IEC 27001,https://www.thoughtriver.com/pricing,2026-12-08
+deal-management,DealRoom,,https://dealroom.net/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,https://dealroom.net/products/pricing,2026-12-08
+deal-management,Devensoft,,https://devensoft.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,https://devensoft.com/pricing,2026-12-08
+deal-management,EKNOW,,https://www.eknow.com/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.eknow.com/how-to-buy,2026-12-08
+deal-management,Midaxo,,https://www.midaxo.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001; HIPAA BAA available,https://www.midaxo.com/pricing,2026-12-08
+post-merger-integration,MergerWare,,https://www.mergerware.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.mergerware.com/pricing/,2026-12-08
+closing-management,Closing Folders,iManage,https://closingfolders.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001; ISO/IEC 27017; ISO/IEC 27018; ISO/IEC 27701; SOC 2 Type II; SOC 3,https://closingfolders.com/pricing/,2026-12-08
+closing-management,Litera Transact,Litera,https://www.litera.com/capabilities/close,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.litera.com/store,2026-11-07
+closing-management,SimplyAgree,,https://simplyagree.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,https://simplyagree.com/pricing,2026-12-08
+escrow-paying-agent,BNY,The Bank of New York Mellon Corporation,https://www.bny.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+escrow-paying-agent,Computershare,,https://www.computershare.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC (type not named); ISO/IEC 27001,,2026-12-08
+escrow-paying-agent,Escrow.com,,https://www.escrow.com,lists_prices,0.7,USD,percent of transaction amount (merchandise + shipping),per transaction,not_stated,not_stated,Not stated,yes,,https://www.escrow.com/fee-calculator,2026-12-08
+escrow-paying-agent,Fortis Advisors,,https://www.fortisrep.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+escrow-paying-agent,J.P. Morgan Escrow Services,JPMorgan Chase & Co.,https://www.jpmorgan.com/payments/solutions/escrow-services,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+escrow-paying-agent,SRS Acquiom,,https://www.srsacquiom.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 (type not named); SOC 3,,2026-12-08
+escrow-paying-agent,U.S. Bank Global Corporate Trust,U.S. Bancorp,https://www.usbank.com/investment-services/global-corporate-trust/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+escrow-paying-agent,Wilmington Trust,M&T Bank Corporation,https://www.wilmingtontrust.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+equity-management,Astrella,"EQ (EQ Private Company Solutions, Inc.)",https://astrella.com,lists_prices,1200,USD,per year,per year,no_listed,yes,Free trial,sales_only,,https://astrella.com/pricing/,2026-12-08
+equity-management,Cake Equity,,https://www.cakeequity.com,lists_prices,1000,USD,per year,annually,yes,not_stated,Free plan,yes,ISO/IEC 27001:2022,https://www.cakeequity.com/pricing,2026-12-08
+equity-management,Eqvista,,https://eqvista.com,lists_prices,2,USD,per stakeholder per month,,yes,not_stated,Free plan,yes,,https://eqvista.com/pricing/,2026-12-08
+equity-management,J.P. Morgan Workplace Solutions,JPMorgan Chase & Co.,https://www.jpmorganworkplacesolutions.com,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.jpmorganworkplacesolutions.com/pricing/,2026-12-08
+equity-management,Ledgy,,https://ledgy.com,lists_prices,5000,EUR,per year,starts at,yes,not_stated,Free plan,not_stated,SOC 2 Type II; SOC 1 Type II; ISO/IEC 27001,https://ledgy.com/company-pricing,2026-12-08
+equity-management,Morgan Stanley at Work,Morgan Stanley,https://www.morganstanley.com/atwork,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-11-07
+equity-management,Optio Incentives,,https://www.optioincentives.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 (type not named); SOC 1 (type not named),https://www.optioincentives.com/pricing,2026-12-08
+equity-management,OptionTrax,Empower,https://www.optiontrax.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.optiontrax.com/get-pricing/,2026-12-08
+equity-management,Qapita,,https://www.qapita.com,lists_prices,1600,USD,per year,annual,yes,not_stated,Free plan,yes,,https://www.qapita.com/pricing,2026-12-08
+equity-management,Vestd,,https://www.vestd.com,lists_prices,25,GBP,per month,from,no_listed,not_stated,Not stated,not_stated,ISO/IEC 27001,https://www.vestd.com/pricing,2026-12-08
+equity-management,Xumane,,https://www.xumane.com,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,,https://www.xumane.com/plans-and-pricing,2026-12-08
+portfolio-monitoring,73 Strings,,https://www.73strings.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; SOC 1,,2026-12-08
+portfolio-monitoring,Allvue,,https://www.allvuesystems.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II; SOC 1 Type II,,2026-12-08
+portfolio-monitoring,Chronograph,,https://www.chronograph.pe/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type I; SOC 1 Type I,,2026-12-08
+portfolio-monitoring,Cobalt,FactSet,https://www.factset.com/marketplace/catalog/product/portfolio-monitoring-platform,unreadable,,,,,not_stated,yes,Free trial,sales_only,,https://www.factset.com/factset-pricing,2026-12-08
+portfolio-monitoring,eFront,BlackRock,https://www.efront.com/en,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,,,2026-12-08
+portfolio-monitoring,Lumonic,,https://www.lumonic.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,,2026-12-08
+portfolio-monitoring,Quantium,,https://quantium.pe/,quote_only,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,https://quantium.pe/pricing/,2026-12-08
+portfolio-monitoring,Standard Metrics,,https://standardmetrics.io/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,SOC 2 Type II,,2026-12-08
+portfolio-monitoring,Vestberry,,https://vestberry.com/,no_pricing_page,,,,,not_stated,not_stated,Not stated,sales_only,ISO/IEC 27001,,2026-12-08
